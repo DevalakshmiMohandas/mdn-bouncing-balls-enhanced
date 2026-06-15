@@ -1,0 +1,46 @@
+html, body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  position: absolute;
+  left: 20px;
+  top: 10px;
+  margin: 0;
+}
+
+#counter {
+  position: absolute;
+  top: 50px;
+  left: 20px;
+}
+
+#score {
+  position: absolute;
+  top: 80px;
+  left: 20px;
+}
+
+#highscore {
+  position: absolute;
+  top: 110px;
+  left: 20px;
+}
+
+#gameOver {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: gold;
+}
+
+canvas {
+  display: block;
+}
